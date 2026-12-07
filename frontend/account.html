@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f5f7">
+    <title>Account — Nexora</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="scan.css">
+    <link rel="stylesheet" href="account.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="scan.js" defer></script>
+</head>
+<body class="account-body">
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">Nexora</a></div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="scan.html">Scan</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="nav-actions">
+                <a class="icon-btn" href="scan.html">Open scanner</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="account-page">
+        <header class="account-intro">
+            <span class="account-kicker">NEXORA ACCOUNT</span>
+            <h1 id="accountTitle">Your security workspace</h1>
+            <p id="accountMessage" role="status" aria-live="polite">Sign in to sync your scan history, view analytics, and download reports.</p>
+        </header>
+
+        <section class="account-panel" aria-labelledby="accountTitle">
+            <div id="authForms" class="account-auth">
+                <div class="account-tabs" role="tablist" aria-label="Account access">
+                    <button type="button" class="active" role="tab" aria-selected="true" data-account-mode="login" onclick="setAccountMode('login')">Sign in</button>
+                    <button type="button" role="tab" aria-selected="false" data-account-mode="register" onclick="setAccountMode('register')">Create account</button>
+                </div>
+
+                <form id="loginForm" class="auth-form account-form" autocomplete="on">
+                    <div><h2>Welcome back</h2><p>Sign in to open your saved scans and reports.</p></div>
+                    <label>Email<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+                    <label>Password<input name="password" type="password" autocomplete="current-password" required maxlength="72"></label>
+                    <button class="account-button account-submit" type="submit">Sign in</button>
+                    <p class="account-form-note">Your account features become available when the Nexora server and database are configured.</p>
+                </form>
+
+                <form id="registerForm" class="auth-form account-form" autocomplete="on" hidden>
+                    <div><h2>Create your account</h2><p>Keep your scan history and reports together.</p></div>
+                    <label>Name<input name="name" autocomplete="name" required maxlength="80"></label>
+                    <label>Email<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+                    <label>Password<input name="password" type="password" autocomplete="new-password" required minlength="10" maxlength="72"></label>
+                    <button class="account-button account-submit" type="submit">Create account</button>
+                    <p class="account-form-note">Use at least 10 characters. Nexora will ask you to sign in after registration.</p>
+                </form>
+            </div>
+
+            <div id="accountDashboard" class="account-dashboard" hidden>
+                <div class="account-heading">
+                    <div><h2>Your account</h2><p>Your private scan history and reports.</p></div>
+                    <button id="logoutBtn" class="account-button secondary" type="button" onclick="logout()">Sign out</button>
+                </div>
+                <div id="accountTools" hidden>
+                    <div class="analytics-summary">
+                        <div><strong id="accountTotal">0</strong><span>Saved scans</span></div>
+                        <div><strong id="accountThreats">0</strong><span>Danger findings</span></div>
+                    </div>
+                    <h3 class="account-section-title">Activity · last 14 days</h3>
+                    <div class="analytics-chart" id="analyticsChart" aria-label="Daily scans chart"></div>
+                    <h3 class="account-section-title">Saved scans</h3>
+                    <div class="saved-scans" id="savedScans"></div>
+                    <button id="loadMoreScans" class="account-button secondary load-more" type="button" onclick="loadMoreScans()" hidden>Load more scans</button>
+                </div>
+                <div id="adminTools" class="admin-tools" hidden>
+                    <h3 class="account-section-title">Admin overview</h3>
+                    <div id="adminSummary" class="analytics-summary"></div>
+                    <div id="adminUsers" class="saved-scans"></div>
+                </div>
+            </div>
+        </section>
+        <p class="account-backlink"><a href="scan.html">← Back to the scanner</a></p>
+    </main>
+</body>
+</html>

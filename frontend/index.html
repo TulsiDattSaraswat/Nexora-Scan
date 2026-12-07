@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nexora</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- 🔝 MODERN NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <!-- Left -->
+            <div class="logo">Nexora</div>
+
+            <!-- Center -->
+            <div class="nav-links">
+                <a href="#featuresSection" onclick="scrollToFeatures(event)">Features</a>
+                <a href="about.html">About</a>
+                <a href="account.html">Account</a>
+            </div>
+
+            <!-- Right -->
+            <div class="nav-actions">
+                <a class="icon-btn" aria-label="Email Nexora" href="mailto:tulsidattsaraswat2005@gmail.com">📩</a>
+                <a class="icon-btn" aria-label="Nexora on LinkedIn" href="https://www.linkedin.com/in/tulsi-datt-saraswat/" target="_blank" rel="noopener noreferrer">🔗</a>
+            </div>
+
+        </div>
+
+
+
+    </nav>
+    <!-- FEATURES DROPDOWN -->
+    <div class="features-dropdown" id="featuresDropdown">
+        <div class="features-dropdown-inner">
+            <div class="fd-item">
+                <span class="fd-icon">🔗</span>
+                <div>
+                    <strong>URL Scanner</strong>
+                    <p>Paste any suspicious link and get an instant threat report.</p>
+                </div>
+            </div>
+            <div class="fd-item">
+                <span class="fd-icon">🖼️</span>
+                <div>
+                    <strong>Image Scanner</strong>
+                    <p>Check image signatures, structure, metadata and embedded content using heuristics.</p>
+                </div>
+            </div>
+            <div class="fd-item">
+                <span class="fd-icon">🛡️</span>
+                <div>
+                    <strong>Local Scanner</strong>
+                    <p>Rule engine + machine-learning model analyze URLs and image file structure.</p>
+                </div>
+            </div>
+            <div class="fd-item">
+                <span class="fd-icon">📋</span>
+                <div>
+                    <strong>Scan History</strong>
+                    <p>Review all your past scans with threat scores and details.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- 🌌 HERO -->
+    <section class="hero">
+
+        <h1 class="main-title">Check links and images<br>before you trust them</h1>
+
+        <p class="hero-desc">
+            Nexora checks URLs with rules and a local machine-learning model, and inspects image file structure for suspicious signals.
+            Use the results as guidance and verify anything important through a trusted source.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="scan.html" class="primary-cta">Start a scan</a>
+            <!-- <span class="secondary-text">Help Us Improve</span> -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeUJ2tu1JofsAkH496J_a6pSqtxx9pL6OYFFMrln2MkK1_7Rw/viewform?usp=publish-editor"
+                target="_blank" rel="noopener noreferrer" class="secondary-text">
+                Help Us Improve
+            </a>
+        </div>
+
+    </section>
+
+    <!-- 🧠 SIMPLE TEXT SECTION -->
+    <section class="safe-section">
+
+        <h2 class="safe-title">
+            Stay Safe with Nexora
+        </h2>
+
+        <p class="safe-desc">
+            Nexora highlights patterns that may indicate phishing or suspicious image content. A clean result is not proof that a link or file is safe.
+        </p>
+    </section>
+
+    <!-- 🎯 FEATURE SLIDER BOX -->
+    <section class="feature-slider" id="featuresSection">
+
+        <div class="feature-box">
+
+            <div class="top-line"></div>
+
+            <div class="slider-container">
+
+                <div class="slide active">
+                    <h4>Feature 1 of 5</h4>
+                    <h2>How Nexora Protects You</h2>
+                    <p>Combines URL rules and a local model to surface suspicious signals.</p>
+                </div>
+
+                <div class="slide">
+                    <h4>Feature 2 of 5</h4>
+                    <h2>Smart Protection with Nexora</h2>
+                    <p>Reviews image signatures, structure and selected content indicators.</p>
+                </div>
+
+                <div class="slide">
+                    <h4>Feature 3 of 5</h4>
+                    <h2>Stay Safe with Nexora</h2>
+                    <p>Shows a score with the signals that contributed to it.</p>
+                </div>
+
+                <div class="slide">
+                    <h4>Feature 4 of 5</h4>
+                    <h2>Your Digital Safety, Simplified</h2>
+                    <p>Run checks locally with the Nexora API and static web interface.</p>
+                </div>
+
+                <div class="slide">
+                    <h4>Feature 5 of 5</h4>
+                    <h2>Secure Every Click with Nexora</h2>
+                    <p>See useful checks while remembering automated scans can miss threats.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- DOTS -->
+        <div class="dots">
+            <span onclick="goToSlide(0)" class="active"></span>
+            <span onclick="goToSlide(1)"></span>
+            <span onclick="goToSlide(2)"></span>
+            <span onclick="goToSlide(3)"></span>
+            <span onclick="goToSlide(4)"></span>
+        </div>
+
+    </section>
+
+    <footer class="site-footer">
+        <p>Nexora provides heuristic checks to help you review suspicious URLs and images.</p>
+        <a href="about.html">How Nexora works</a>
+    </footer>
+</body>
+</html>

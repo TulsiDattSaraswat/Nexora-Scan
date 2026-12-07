@@ -1,0 +1,36 @@
+.account-body { color: #111827; }
+.account-page { position: relative; z-index: 1; width: min(680px, calc(100% - 36px)); margin: 0 auto; padding: 132px 0 72px; }
+.account-intro { margin: 0 0 26px; text-align: center; }
+.account-kicker { display: inline-block; margin-bottom: 10px; color: #2450cc; font-size: .76rem; font-weight: 800; letter-spacing: .13em; }
+.account-intro h1 { margin: 0 0 10px; font-size: clamp(2rem, 5vw, 2.8rem); letter-spacing: -.045em; }
+.account-intro p { max-width: 540px; margin: 0 auto; color: #647084; font-size: 1rem; line-height: 1.6; }
+.account-panel { margin: 0; padding: clamp(20px, 5vw, 38px); border: 1px solid #dfe4ed; border-radius: 22px; background: rgba(255,255,255,.96); box-shadow: 0 22px 60px rgba(15,23,42,.09); }
+.account-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin: 0 auto 24px; padding: 5px; border: 1px solid #e4e8f0; border-radius: 12px; background: #f5f7fb; }
+.account-tabs button { min-height: 43px; border: 0; border-radius: 8px; background: transparent; color: #596579; font: inherit; font-weight: 650; cursor: pointer; }
+.account-tabs button.active { background: #fff; color: #1949ce; box-shadow: 0 2px 8px rgba(15,23,42,.1); }
+.account-form { max-width: 470px; margin: 0 auto; padding: 4px 0 0; border: 0; background: transparent; }
+.account-form > div { margin: 0 0 4px; }
+.account-form h2 { margin: 0 0 6px; font-size: 1.45rem; letter-spacing: -.025em; }
+.account-form > div p, .account-form-note { color: #667085; font-size: .88rem; line-height: 1.5; }
+.account-form label { color: #475467; font-size: .9rem; font-weight: 550; }
+.account-form input { min-height: 48px; border-color: #cfd6e2; background: #fff; color: #101828; }
+.account-form input:focus { border-color: #3159dc; outline: 3px solid rgba(49,89,220,.15); }
+.account-submit { min-height: 48px; margin-top: 5px; font-size: 1rem; }
+.account-form-note { margin: 0; text-align: center; }
+.account-dashboard[hidden], .account-auth[hidden] { display: none; }
+.account-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:24px; }
+.account-heading h2 { margin: 0 0 5px; font-size:1.35rem; }
+.account-heading p { color:#667085; font-size:.9rem; }
+.account-section-title { margin: 26px 0 12px; font-size:1rem; }
+.load-more { display:block; margin:16px auto 0; }
+.admin-tools { margin-top: 30px; padding-top: 20px; border-top: 1px solid #e4e8f0; }
+.account-backlink { margin: 22px 0 0; text-align: center; }
+.account-backlink a { color:#2450cc; font-size:.9rem; font-weight:600; text-decoration:none; }
+.account-backlink a:hover { text-decoration:underline; }
+.account-body .nav-container .logo a { color:inherit; text-decoration:none; }
+@media (max-width: 560px) {
+    .account-page { padding-top: 112px; }
+    .account-panel { border-radius: 16px; }
+    .account-heading { align-items:flex-start; flex-direction:column; }
+    .account-heading .account-button { align-self:flex-start; }
+}
