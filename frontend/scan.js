@@ -6,7 +6,7 @@
 // Backend URL. Served from localhost -> talk to a local backend (node server.js);
 // otherwise use the deployed Render backend. Override with window.PIXSAFE_API_BASE.
 const API_BASE = window.PIXSAFE_API_BASE
-    || (['localhost', '127.0.0.1'].includes(location.hostname) ? 'http://localhost:3000' : 'https://pixsafe.onrender.com');
+    || (['localhost', '127.0.0.1'].includes(location.hostname) ? 'http://localhost:3000' : 'https://nexora-scan.onrender.com');
 // Session tokens are kept only in memory for legacy bearer fallback; new sessions use HttpOnly cookies.
 let authToken = '';
 let csrfToken = '';
